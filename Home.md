@@ -33,4 +33,4 @@
 
 `기술적 근거` : Tensorflow Lite는 경량화된 머신러닝 모델을 제공하지만, 기기의 리소스를 많이 사용합니다. 이를 보완하기 위해 촬영 과정에서 불필요한 리소스 사용을 억제하고, 전력 소모를 줄여보려고 노력했습니다. 물론 컴퓨팅 자원이나 온도를 추적하며 테스트하지는 못했지만, 학교에서 배웠던 이론으로 최선을 다했다고 생각합니다.
 
-<img width="1200" alt="image" src="https://github.com/user-attachments/assets/2574fc1c-a78e-4d6d-9c4d-c24338ab3219">
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/983b7e16-442a-48c5-a9c0-545cade5652e">
